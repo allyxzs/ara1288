@@ -1,0 +1,12 @@
+{
+  "reference": "2026-12-17",
+  "tasks": [
+    {"title": "Invoice #1042 — Aurora", "project": "Aurora Storefront", "kind": "invoice", "due": "2026-12-14", "amount": 18000},
+    {"title": "Milestone: Beta go-live", "project": "Beta Logistics Hub", "kind": "milestone", "due": "2026-12-16"},
+    {"title": "Follow up Cedar brand approval", "project": "Cedar Rebrand", "kind": "followup", "due": "2026-12-17"},
+    {"title": "Invoice #1043 — Delta", "project": "Delta Checkout", "kind": "invoice", "due": "2026-12-19", "amount": 13500},
+    {"title": "Weekly report — Echo", "project": "Echo Loyalty App", "kind": "report", "due": "2026-12-21"},
+    {"title": "Milestone: Aurora phase 2 kickoff", "project": "Aurora Storefront", "kind": "milestone", "due": "2026-12-28"},
+    {"title": "Invoice #1039 — Cedar (paid)", "project": "Cedar Rebrand", "kind": "invoice", "due": "2026-12-10", "amount": 9000, "done": true}
+  ]
+}
