@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Tasks per lane">
+<rect width="880" height="460" fill="#0e1a12"/><text x="40" y="46" font-family="monospace" font-size="24" font-weight="700" fill="#eef6ee">ARA 1288 — Tasks per automation lane</text>
+<text x="40" y="108" font-family="monospace" font-size="16" fill="#cfe3cb">Overdue</text><rect x="220" y="86" width="280" height="34" rx="9" fill="#f87171"/><text x="512" y="108" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">2</text>
+<text x="40" y="172" font-family="monospace" font-size="16" fill="#cfe3cb">Today</text><rect x="220" y="150" width="140" height="34" rx="9" fill="#a3c585"/><text x="372" y="172" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">1</text>
+<text x="40" y="236" font-family="monospace" font-size="16" fill="#cfe3cb">This week</text><rect x="220" y="214" width="280" height="34" rx="9" fill="#fbbf24"/><text x="512" y="236" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">2</text>
+<text x="40" y="300" font-family="monospace" font-size="16" fill="#cfe3cb">Later</text><rect x="220" y="278" width="140" height="34" rx="9" fill="#7dd3fc"/><text x="372" y="300" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">1</text>
+<text x="40" y="364" font-family="monospace" font-size="16" fill="#cfe3cb">Done</text><rect x="220" y="342" width="140" height="34" rx="9" fill="#5f8d6a"/><text x="372" y="364" font-family="monospace" font-size="16" font-weight="700" fill="#ffffff">1</text>
+</svg>
